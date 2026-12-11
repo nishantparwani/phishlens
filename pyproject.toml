@@ -1,0 +1,25 @@
+[project]
+name = "phishlens"
+version = "1.0.0"
+description = "Spot phishing links in bank and UPI messages. PhishLens shows where each address leads and which brand it imitates, without opening the link."
+keywords = ["phishing-detection", "url-analysis", "machine-learning", "fastapi", "pytorch", "upi"]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.26", "pandas>=2.1", "pyarrow>=14", "scipy>=1.11", "scikit-learn==1.7.2", "torch>=2.2",
+  "fastapi>=0.110", "uvicorn>=0.29", "requests>=2.31", "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+phishlens = "phishlens.__main__:main"
+
+[tool.setuptools]
+packages = ["phishlens", "jaal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

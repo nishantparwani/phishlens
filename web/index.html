@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishLens · phishing link detector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">🔎</span><div><b>PhishLens</b><small>phishing link analysis</small></div></div>
+  <nav role="tablist">
+    <button role="tab" data-tab="check" aria-selected="true">Check a link</button>
+    <button role="tab" data-tab="lab">Evidence</button>
+    <button role="tab" data-tab="brands">Brand watch</button>
+    <button id="theme" title="Switch light / dark" aria-label="Switch theme">◐</button>
+  </nav>
+</header>
+
+<main>
+<section id="tab-check">
+  <div class="hero">
+    <h1>Got a link in an SMS or WhatsApp message? Paste it here.</h1>
+    <p class="sub">Paste a link or the whole message. PhishLens highlights the destination domain and looks for signs of impersonation without opening the link.</p>
+    <form id="form">
+      <textarea id="text" rows="3" spellcheck="false" placeholder="Dear customer, your SBI YONO account will be blocked today. Update PAN now: http://..."></textarea>
+      <div class="row"><button type="submit" class="primary">Check</button><span class="hint">Try:</span><span id="samples"></span></div>
+    </form>
+  </div>
+  <div id="results"></div>
+  <div id="tiles" class="tiles"></div>
+</section>
+
+<section id="tab-lab" hidden>
+  <h1>Does it actually work? The evidence.</h1>
+  <p class="sub" id="lab-intro"></p>
+  <div id="lab"></div>
+</section>
+
+<section id="tab-brands" hidden>
+  <h1>Who is being impersonated</h1>
+  <p class="sub">Every phishing link in the collection whose hostname uses a known brand name, a misspelling of it, or look-alike characters. Links are defanged (hxxp, [.]) so they cannot be clicked. Public feeds are dominated by global brands; India-targeted links mostly travel by SMS and WhatsApp and are reported less, so those rows are small.</p>
+  <div class="row"><label class="chk"><input type="checkbox" id="india-only"> Indian brands only</label></div>
+  <div id="brands"></div>
+</section>
+</main>
+<footer>Educational and research software. A clear result is not a guarantee. Report fraud at cybercrime.gov.in or call 1930.</footer>
+<div id="tip" class="tip" hidden></div>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

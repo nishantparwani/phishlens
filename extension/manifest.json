@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "PhishLens link check",
+  "version": "1.0.0",
+  "description": "Check the current page's address, or any link you paste, against a PhishLens server running on your own computer.",
+  "action": { "default_popup": "popup.html", "default_title": "PhishLens: check this address" },
+  "permissions": ["activeTab"],
+  "host_permissions": ["http://127.0.0.1:8000/*"]
+}

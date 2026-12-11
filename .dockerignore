@@ -1,0 +1,4 @@
+.git
+publish/
+data/raw/
+data/dataset.parquet

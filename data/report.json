@@ -1,0 +1,2456 @@
+{
+ "generated": "2026-11-11T06:09:33+00:00",
+ "data": {
+  "n_raw": 295878,
+  "n_kept": 137302,
+  "test_starts": "2026-07-16",
+  "valid_starts": "2026-05-21",
+  "first": "2012-06-14",
+  "last": "2026-11-11",
+  "max_per_site": 8,
+  "splits": {
+   "train": {
+    "phish": 23091,
+    "legit": 65546,
+    "sites": 58393
+   },
+   "valid": {
+    "phish": 3977,
+    "legit": 4566,
+    "sites": 6725
+   },
+   "test": {
+    "phish": 9234,
+    "legit": 10069,
+    "sites": 15057
+   },
+   "dropped": {
+    "phish": 278,
+    "legit": 3247,
+    "sites": 2345
+   },
+   "tranco_extra": {
+    "phish": 0,
+    "legit": 17294,
+    "sites": 17294
+   }
+  },
+  "sources": [
+   {
+    "source": "commoncrawl",
+    "label": 0,
+    "n": 36
+   },
+   {
+    "source": "hackernews",
+    "label": 0,
+    "n": 50339
+   },
+   {
+    "source": "tranco",
+    "label": 0,
+    "n": 6000
+   },
+   {
+    "source": "wikipedia",
+    "label": 0,
+    "n": 23806
+   },
+   {
+    "source": "openphish",
+    "label": 1,
+    "n": 276
+   },
+   {
+    "source": "phishdb",
+    "label": 1,
+    "n": 14257
+   },
+   {
+    "source": "phishdb_india",
+    "label": 1,
+    "n": 1713
+   },
+   {
+    "source": "phishtank",
+    "label": 1,
+    "n": 20056
+   }
+  ],
+  "site_overlap_train_test": 0
+ },
+ "main": {
+  "models": {
+   "checklist": {
+    "auc": 0.6164,
+    "ap": 0.5834,
+    "tpr_at_1pct": 0.0652,
+    "tpr_at_01pct": 0.0171,
+    "roc": [
+     [
+      0.0001,
+      0.0099
+     ],
+     [
+      0.00012,
+      0.01
+     ],
+     [
+      0.00014,
+      0.0102
+     ],
+     [
+      0.00016,
+      0.0104
+     ],
+     [
+      0.00019,
+      0.0106
+     ],
+     [
+      0.00022,
+      0.0108
+     ],
+     [
+      0.00026,
+      0.0111
+     ],
+     [
+      0.0003,
+      0.0115
+     ],
+     [
+      0.00035,
+      0.0119
+     ],
+     [
+      0.00041,
+      0.0124
+     ],
+     [
+      0.00048,
+      0.0129
+     ],
+     [
+      0.00056,
+      0.0135
+     ],
+     [
+      0.00065,
+      0.0143
+     ],
+     [
+      0.00076,
+      0.0152
+     ],
+     [
+      0.00089,
+      0.0162
+     ],
+     [
+      0.00104,
+      0.0174
+     ],
+     [
+      0.00122,
+      0.0188
+     ],
+     [
+      0.00142,
+      0.0205
+     ],
+     [
+      0.00166,
+      0.0224
+     ],
+     [
+      0.00194,
+      0.0246
+     ],
+     [
+      0.00227,
+      0.0272
+     ],
+     [
+      0.00265,
+      0.0303
+     ],
+     [
+      0.0031,
+      0.0339
+     ],
+     [
+      0.00363,
+      0.0381
+     ],
+     [
+      0.00424,
+      0.043
+     ],
+     [
+      0.00495,
+      0.0487
+     ],
+     [
+      0.00579,
+      0.0547
+     ],
+     [
+      0.00677,
+      0.0571
+     ],
+     [
+      0.00791,
+      0.06
+     ],
+     [
+      0.00925,
+      0.0633
+     ],
+     [
+      0.01081,
+      0.0672
+     ],
+     [
+      0.01264,
+      0.0718
+     ],
+     [
+      0.01477,
+      0.0772
+     ],
+     [
+      0.01727,
+      0.0834
+     ],
+     [
+      0.02019,
+      0.0907
+     ],
+     [
+      0.0236,
+      0.0992
+     ],
+     [
+      0.02759,
+      0.1092
+     ],
+     [
+      0.03225,
+      0.1209
+     ],
+     [
+      0.03769,
+      0.1345
+     ],
+     [
+      0.04406,
+      0.1504
+     ],
+     [
+      0.05151,
+      0.169
+     ],
+     [
+      0.06021,
+      0.1908
+     ],
+     [
+      0.07038,
+      0.2162
+     ],
+     [
+      0.08227,
+      0.246
+     ],
+     [
+      0.09617,
+      0.2773
+     ],
+     [
+      0.11242,
+      0.2927
+     ],
+     [
+      0.13141,
+      0.3107
+     ],
+     [
+      0.15362,
+      0.3318
+     ],
+     [
+      0.17957,
+      0.3564
+     ],
+     [
+      0.20991,
+      0.3852
+     ],
+     [
+      0.24538,
+      0.4189
+     ],
+     [
+      0.28683,
+      0.4582
+     ],
+     [
+      0.33529,
+      0.5042
+     ],
+     [
+      0.39194,
+      0.558
+     ],
+     [
+      0.45816,
+      0.6186
+     ],
+     [
+      0.53557,
+      0.6731
+     ],
+     [
+      0.62605,
+      0.7368
+     ],
+     [
+      0.73182,
+      0.8112
+     ],
+     [
+      0.85547,
+      0.8983
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "features": {
+    "auc": 0.9708,
+    "ap": 0.9709,
+    "tpr_at_1pct": 0.6936,
+    "tpr_at_01pct": 0.3892,
+    "roc": [
+     [
+      0.0001,
+      0.3089
+     ],
+     [
+      0.00012,
+      0.3089
+     ],
+     [
+      0.00014,
+      0.3089
+     ],
+     [
+      0.00016,
+      0.3089
+     ],
+     [
+      0.00019,
+      0.3089
+     ],
+     [
+      0.00022,
+      0.3661
+     ],
+     [
+      0.00026,
+      0.3661
+     ],
+     [
+      0.0003,
+      0.369
+     ],
+     [
+      0.00035,
+      0.369
+     ],
+     [
+      0.00041,
+      0.369
+     ],
+     [
+      0.00048,
+      0.369
+     ],
+     [
+      0.00056,
+      0.369
+     ],
+     [
+      0.00065,
+      0.369
+     ],
+     [
+      0.00076,
+      0.3717
+     ],
+     [
+      0.00089,
+      0.3724
+     ],
+     [
+      0.00104,
+      0.3892
+     ],
+     [
+      0.00122,
+      0.4128
+     ],
+     [
+      0.00142,
+      0.4199
+     ],
+     [
+      0.00166,
+      0.4425
+     ],
+     [
+      0.00194,
+      0.4626
+     ],
+     [
+      0.00227,
+      0.4765
+     ],
+     [
+      0.00265,
+      0.5173
+     ],
+     [
+      0.0031,
+      0.5494
+     ],
+     [
+      0.00363,
+      0.5693
+     ],
+     [
+      0.00424,
+      0.5821
+     ],
+     [
+      0.00495,
+      0.6008
+     ],
+     [
+      0.00579,
+      0.6261
+     ],
+     [
+      0.00677,
+      0.6439
+     ],
+     [
+      0.00791,
+      0.6637
+     ],
+     [
+      0.00925,
+      0.6883
+     ],
+     [
+      0.01081,
+      0.7098
+     ],
+     [
+      0.01264,
+      0.7235
+     ],
+     [
+      0.01477,
+      0.7401
+     ],
+     [
+      0.01727,
+      0.7536
+     ],
+     [
+      0.02019,
+      0.7698
+     ],
+     [
+      0.0236,
+      0.788
+     ],
+     [
+      0.02759,
+      0.8014
+     ],
+     [
+      0.03225,
+      0.8157
+     ],
+     [
+      0.03769,
+      0.8331
+     ],
+     [
+      0.04406,
+      0.8437
+     ],
+     [
+      0.05151,
+      0.8568
+     ],
+     [
+      0.06021,
+      0.8719
+     ],
+     [
+      0.07038,
+      0.8863
+     ],
+     [
+      0.08227,
+      0.9007
+     ],
+     [
+      0.09617,
+      0.9142
+     ],
+     [
+      0.11242,
+      0.925
+     ],
+     [
+      0.13141,
+      0.9361
+     ],
+     [
+      0.15362,
+      0.9469
+     ],
+     [
+      0.17957,
+      0.9553
+     ],
+     [
+      0.20991,
+      0.963
+     ],
+     [
+      0.24538,
+      0.9702
+     ],
+     [
+      0.28683,
+      0.9779
+     ],
+     [
+      0.33529,
+      0.9838
+     ],
+     [
+      0.39194,
+      0.9896
+     ],
+     [
+      0.45816,
+      0.9942
+     ],
+     [
+      0.53557,
+      0.997
+     ],
+     [
+      0.62605,
+      0.9977
+     ],
+     [
+      0.73182,
+      0.9989
+     ],
+     [
+      0.85547,
+      0.9996
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "ngrams": {
+    "auc": 0.9828,
+    "ap": 0.9823,
+    "tpr_at_1pct": 0.7777,
+    "tpr_at_01pct": 0.4753,
+    "roc": [
+     [
+      0.0001,
+      0.3206
+     ],
+     [
+      0.00012,
+      0.3206
+     ],
+     [
+      0.00014,
+      0.3206
+     ],
+     [
+      0.00016,
+      0.3206
+     ],
+     [
+      0.00019,
+      0.3206
+     ],
+     [
+      0.00022,
+      0.3699
+     ],
+     [
+      0.00026,
+      0.3699
+     ],
+     [
+      0.0003,
+      0.3728
+     ],
+     [
+      0.00035,
+      0.3728
+     ],
+     [
+      0.00041,
+      0.3849
+     ],
+     [
+      0.00048,
+      0.3849
+     ],
+     [
+      0.00056,
+      0.3896
+     ],
+     [
+      0.00065,
+      0.3932
+     ],
+     [
+      0.00076,
+      0.4155
+     ],
+     [
+      0.00089,
+      0.4355
+     ],
+     [
+      0.00104,
+      0.4753
+     ],
+     [
+      0.00122,
+      0.5109
+     ],
+     [
+      0.00142,
+      0.5397
+     ],
+     [
+      0.00166,
+      0.5723
+     ],
+     [
+      0.00194,
+      0.6026
+     ],
+     [
+      0.00227,
+      0.6081
+     ],
+     [
+      0.00265,
+      0.6413
+     ],
+     [
+      0.0031,
+      0.6657
+     ],
+     [
+      0.00363,
+      0.6803
+     ],
+     [
+      0.00424,
+      0.6936
+     ],
+     [
+      0.00495,
+      0.7053
+     ],
+     [
+      0.00579,
+      0.7331
+     ],
+     [
+      0.00677,
+      0.7415
+     ],
+     [
+      0.00791,
+      0.7593
+     ],
+     [
+      0.00925,
+      0.7743
+     ],
+     [
+      0.01081,
+      0.7818
+     ],
+     [
+      0.01264,
+      0.7927
+     ],
+     [
+      0.01477,
+      0.8104
+     ],
+     [
+      0.01727,
+      0.8233
+     ],
+     [
+      0.02019,
+      0.8418
+     ],
+     [
+      0.0236,
+      0.8536
+     ],
+     [
+      0.02759,
+      0.8693
+     ],
+     [
+      0.03225,
+      0.8806
+     ],
+     [
+      0.03769,
+      0.8908
+     ],
+     [
+      0.04406,
+      0.9044
+     ],
+     [
+      0.05151,
+      0.9179
+     ],
+     [
+      0.06021,
+      0.9274
+     ],
+     [
+      0.07038,
+      0.9372
+     ],
+     [
+      0.08227,
+      0.9454
+     ],
+     [
+      0.09617,
+      0.9529
+     ],
+     [
+      0.11242,
+      0.9582
+     ],
+     [
+      0.13141,
+      0.9645
+     ],
+     [
+      0.15362,
+      0.97
+     ],
+     [
+      0.17957,
+      0.9769
+     ],
+     [
+      0.20991,
+      0.9808
+     ],
+     [
+      0.24538,
+      0.9872
+     ],
+     [
+      0.28683,
+      0.991
+     ],
+     [
+      0.33529,
+      0.9937
+     ],
+     [
+      0.39194,
+      0.9961
+     ],
+     [
+      0.45816,
+      0.9983
+     ],
+     [
+      0.53557,
+      0.9991
+     ],
+     [
+      0.62605,
+      0.9996
+     ],
+     [
+      0.73182,
+      0.9998
+     ],
+     [
+      0.85547,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "charcnn": {
+    "auc": 0.977,
+    "ap": 0.9771,
+    "tpr_at_1pct": 0.7393,
+    "tpr_at_01pct": 0.518,
+    "roc": [
+     [
+      0.0001,
+      0.4664
+     ],
+     [
+      0.00012,
+      0.4664
+     ],
+     [
+      0.00014,
+      0.4664
+     ],
+     [
+      0.00016,
+      0.4664
+     ],
+     [
+      0.00019,
+      0.4664
+     ],
+     [
+      0.00022,
+      0.4681
+     ],
+     [
+      0.00026,
+      0.4681
+     ],
+     [
+      0.0003,
+      0.4744
+     ],
+     [
+      0.00035,
+      0.4744
+     ],
+     [
+      0.00041,
+      0.4827
+     ],
+     [
+      0.00048,
+      0.4827
+     ],
+     [
+      0.00056,
+      0.4881
+     ],
+     [
+      0.00065,
+      0.4965
+     ],
+     [
+      0.00076,
+      0.4981
+     ],
+     [
+      0.00089,
+      0.5078
+     ],
+     [
+      0.00104,
+      0.518
+     ],
+     [
+      0.00122,
+      0.5265
+     ],
+     [
+      0.00142,
+      0.556
+     ],
+     [
+      0.00166,
+      0.5669
+     ],
+     [
+      0.00194,
+      0.5766
+     ],
+     [
+      0.00227,
+      0.5802
+     ],
+     [
+      0.00265,
+      0.5937
+     ],
+     [
+      0.0031,
+      0.6106
+     ],
+     [
+      0.00363,
+      0.6245
+     ],
+     [
+      0.00424,
+      0.6473
+     ],
+     [
+      0.00495,
+      0.6603
+     ],
+     [
+      0.00579,
+      0.6807
+     ],
+     [
+      0.00677,
+      0.6989
+     ],
+     [
+      0.00791,
+      0.7233
+     ],
+     [
+      0.00925,
+      0.7312
+     ],
+     [
+      0.01081,
+      0.7454
+     ],
+     [
+      0.01264,
+      0.7615
+     ],
+     [
+      0.01477,
+      0.7779
+     ],
+     [
+      0.01727,
+      0.7962
+     ],
+     [
+      0.02019,
+      0.8134
+     ],
+     [
+      0.0236,
+      0.8291
+     ],
+     [
+      0.02759,
+      0.8399
+     ],
+     [
+      0.03225,
+      0.8513
+     ],
+     [
+      0.03769,
+      0.8632
+     ],
+     [
+      0.04406,
+      0.8758
+     ],
+     [
+      0.05151,
+      0.8874
+     ],
+     [
+      0.06021,
+      0.8979
+     ],
+     [
+      0.07038,
+      0.9095
+     ],
+     [
+      0.08227,
+      0.9217
+     ],
+     [
+      0.09617,
+      0.9285
+     ],
+     [
+      0.11242,
+      0.939
+     ],
+     [
+      0.13141,
+      0.9462
+     ],
+     [
+      0.15362,
+      0.9551
+     ],
+     [
+      0.17957,
+      0.9645
+     ],
+     [
+      0.20991,
+      0.9711
+     ],
+     [
+      0.24538,
+      0.9765
+     ],
+     [
+      0.28683,
+      0.9825
+     ],
+     [
+      0.33529,
+      0.9885
+     ],
+     [
+      0.39194,
+      0.9936
+     ],
+     [
+      0.45816,
+      0.9969
+     ],
+     [
+      0.53557,
+      0.9985
+     ],
+     [
+      0.62605,
+      0.9998
+     ],
+     [
+      0.73182,
+      1.0
+     ],
+     [
+      0.85547,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "ensemble": {
+    "auc": 0.9875,
+    "ap": 0.9874,
+    "tpr_at_1pct": 0.8209,
+    "tpr_at_01pct": 0.5904,
+    "roc": [
+     [
+      0.0001,
+      0.3751
+     ],
+     [
+      0.00012,
+      0.3751
+     ],
+     [
+      0.00014,
+      0.3751
+     ],
+     [
+      0.00016,
+      0.3751
+     ],
+     [
+      0.00019,
+      0.3751
+     ],
+     [
+      0.00022,
+      0.492
+     ],
+     [
+      0.00026,
+      0.492
+     ],
+     [
+      0.0003,
+      0.5024
+     ],
+     [
+      0.00035,
+      0.5024
+     ],
+     [
+      0.00041,
+      0.5025
+     ],
+     [
+      0.00048,
+      0.5025
+     ],
+     [
+      0.00056,
+      0.5473
+     ],
+     [
+      0.00065,
+      0.5567
+     ],
+     [
+      0.00076,
+      0.557
+     ],
+     [
+      0.00089,
+      0.5779
+     ],
+     [
+      0.00104,
+      0.5904
+     ],
+     [
+      0.00122,
+      0.6015
+     ],
+     [
+      0.00142,
+      0.6401
+     ],
+     [
+      0.00166,
+      0.6538
+     ],
+     [
+      0.00194,
+      0.6663
+     ],
+     [
+      0.00227,
+      0.7009
+     ],
+     [
+      0.00265,
+      0.7224
+     ],
+     [
+      0.0031,
+      0.7357
+     ],
+     [
+      0.00363,
+      0.745
+     ],
+     [
+      0.00424,
+      0.7597
+     ],
+     [
+      0.00495,
+      0.7701
+     ],
+     [
+      0.00579,
+      0.7773
+     ],
+     [
+      0.00677,
+      0.7884
+     ],
+     [
+      0.00791,
+      0.8005
+     ],
+     [
+      0.00925,
+      0.8128
+     ],
+     [
+      0.01081,
+      0.8267
+     ],
+     [
+      0.01264,
+      0.8456
+     ],
+     [
+      0.01477,
+      0.8612
+     ],
+     [
+      0.01727,
+      0.8734
+     ],
+     [
+      0.02019,
+      0.8843
+     ],
+     [
+      0.0236,
+      0.8913
+     ],
+     [
+      0.02759,
+      0.9026
+     ],
+     [
+      0.03225,
+      0.9092
+     ],
+     [
+      0.03769,
+      0.9206
+     ],
+     [
+      0.04406,
+      0.9304
+     ],
+     [
+      0.05151,
+      0.9372
+     ],
+     [
+      0.06021,
+      0.9468
+     ],
+     [
+      0.07038,
+      0.9529
+     ],
+     [
+      0.08227,
+      0.9592
+     ],
+     [
+      0.09617,
+      0.9658
+     ],
+     [
+      0.11242,
+      0.972
+     ],
+     [
+      0.13141,
+      0.977
+     ],
+     [
+      0.15362,
+      0.9808
+     ],
+     [
+      0.17957,
+      0.9851
+     ],
+     [
+      0.20991,
+      0.989
+     ],
+     [
+      0.24538,
+      0.991
+     ],
+     [
+      0.28683,
+      0.9937
+     ],
+     [
+      0.33529,
+      0.9961
+     ],
+     [
+      0.39194,
+      0.9975
+     ],
+     [
+      0.45816,
+      0.9985
+     ],
+     [
+      0.53557,
+      0.9992
+     ],
+     [
+      0.62605,
+      0.9997
+     ],
+     [
+      0.73182,
+      0.9999
+     ],
+     [
+      0.85547,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "stack": {
+   "weights": {
+    "features": 0.517,
+    "ngrams": 0.916,
+    "charcnn": 0.247
+   },
+   "bias": 1.254
+  },
+  "cnn_history": [
+   {
+    "epoch": 1,
+    "train_loss": 0.3886,
+    "valid_auc": 0.9573
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.1961,
+    "valid_auc": 0.9726
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.147,
+    "valid_auc": 0.9791
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.1178,
+    "valid_auc": 0.9813
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.0977,
+    "valid_auc": 0.9811
+   }
+  ],
+  "operating_points": {
+   "suspicious": {
+    "threshold": 0.8592,
+    "promised_fpr": 0.01,
+    "test_fpr": 0.01112,
+    "test_tpr": 0.8344,
+    "false_alarms": 112,
+    "legit_tested": 10069,
+    "caught": 7705,
+    "phish_tested": 9234,
+    "precision_at_realistic_prevalence": 0.0698
+   },
+   "danger": {
+    "threshold": 0.9867,
+    "promised_fpr": 0.001,
+    "test_fpr": 0.00159,
+    "test_tpr": 0.6519,
+    "false_alarms": 16,
+    "legit_tested": 10069,
+    "caught": 6020,
+    "phish_tested": 9234,
+    "precision_at_realistic_prevalence": 0.2911
+   }
+  },
+  "realistic_prevalence": 0.001,
+  "calibration": {
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.1,
+     "n": 8557,
+     "mean_pred": 0.0145,
+     "frac_phish": 0.0186
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 766,
+     "mean_pred": 0.1422,
+     "frac_phish": 0.1697
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.3,
+     "n": 442,
+     "mean_pred": 0.2449,
+     "frac_phish": 0.3009
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.4,
+     "n": 327,
+     "mean_pred": 0.3475,
+     "frac_phish": 0.4128
+    },
+    {
+     "lo": 0.4,
+     "hi": 0.5,
+     "n": 255,
+     "mean_pred": 0.4461,
+     "frac_phish": 0.5098
+    },
+    {
+     "lo": 0.5,
+     "hi": 0.6,
+     "n": 278,
+     "mean_pred": 0.5517,
+     "frac_phish": 0.6367
+    },
+    {
+     "lo": 0.6,
+     "hi": 0.7,
+     "n": 248,
+     "mean_pred": 0.6513,
+     "frac_phish": 0.6613
+    },
+    {
+     "lo": 0.7,
+     "hi": 0.8,
+     "n": 334,
+     "mean_pred": 0.7542,
+     "frac_phish": 0.7725
+    },
+    {
+     "lo": 0.8,
+     "hi": 0.9,
+     "n": 522,
+     "mean_pred": 0.8544,
+     "frac_phish": 0.8908
+    },
+    {
+     "lo": 0.9,
+     "hi": 1.0,
+     "n": 7574,
+     "mean_pred": 0.9899,
+     "frac_phish": 0.988
+    }
+   ],
+   "ece": 0.0096
+  },
+  "checklist_at_suspicious": {
+   "threshold": 2.000000001,
+   "test_fpr": 0.00566,
+   "test_tpr": 0.0544
+  }
+ },
+ "slices": {
+  "caught_by_feed": {
+   "phishtank": {
+    "n": 4953,
+    "rate": 0.8064
+   },
+   "openphish": {
+    "n": 276,
+    "rate": 0.8587
+   },
+   "phishdb": {
+    "n": 3594,
+    "rate": 0.8637
+   },
+   "phishdb_india": {
+    "n": 411,
+    "rate": 0.9002
+   }
+  },
+  "caught_by_hosting": {
+   "attacker's own domain": {
+    "n": 6236,
+    "rate": 0.7883
+   },
+   "free / shared hosting (vercel.app, weebly.com ...)": {
+    "n": 2954,
+    "rate": 0.9306
+   },
+   "raw IP address": {
+    "n": 40,
+    "rate": 1.0
+   },
+   "hosted on a big brand's own domain": {
+    "n": 4,
+    "rate": 0.0
+   }
+  },
+  "caught_by_brand_signal": {
+   "names a known brand in the host": {
+    "n": 1362,
+    "rate": 0.9846
+   },
+   "no brand named": {
+    "n": 7872,
+    "rate": 0.8084
+   }
+  },
+  "caught_india_targeted": {
+   "n": 107,
+   "rate": 0.785
+  },
+  "caught_homepage_only": {
+   "n": 4143,
+   "rate": 0.8088
+  },
+  "false_alarms_by_source": {
+   "hackernews": {
+    "n": 3056,
+    "rate": 0.02
+   },
+   "wikipedia": {
+    "n": 5635,
+    "rate": 0.0053
+   },
+   "commoncrawl": {
+    "n": 8,
+    "rate": 0.0
+   },
+   "tranco": {
+    "n": 1370,
+    "rate": 0.0153
+   }
+  },
+  "false_alarms_india_sites": {
+   "n": 613,
+   "rate": 0.0
+  },
+  "false_alarms_login_pages": {
+   "n": 154,
+   "rate": 0.039
+  }
+ },
+ "drift": [
+  {
+   "month": "2026-07",
+   "n": 623,
+   "caught": 0.8668
+  },
+  {
+   "month": "2026-08",
+   "n": 1111,
+   "caught": 0.8146
+  },
+  {
+   "month": "2026-09",
+   "n": 723,
+   "caught": 0.7455
+  },
+  {
+   "month": "2026-10",
+   "n": 1419,
+   "caught": 0.7829
+  },
+  {
+   "month": "2026-11",
+   "n": 1077,
+   "caught": 0.8347
+  }
+ ],
+ "examples": {
+  "missed_phish": [
+   {
+    "url": "hxxps://netusps[.]com/collections/2020/products/let-s-celebrate-2020-3014?data_from=collection_detail",
+    "score": 0.0002,
+    "source": "phishdb"
+   },
+   {
+    "url": "hxxps://gamecak[.]com/build-item-terbaik-dan-combo-kagura-mobile-legends",
+    "score": 0.0004,
+    "source": "phishdb"
+   },
+   {
+    "url": "hxxps://chlapaz[.]wordpress[.]com/2021/01/25/nuestros-hospitales/",
+    "score": 0.0004,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxps://darkforums[.]as/Thread-Selling-BANCOSOL-BOLIVIA",
+    "score": 0.0012,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxps://quanyinwang[.]com/online-application-request-processing-status-information",
+    "score": 0.0014,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxps://quietcontext[.]blog/slodycze-na-polskim-stole-wigilijnym-i-wielkanocnym/",
+    "score": 0.0023,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxp://zonehmirrors[.]org/defaced/2010/04/13/buy-ugly-house.com",
+    "score": 0.0027,
+    "source": "phishdb"
+   },
+   {
+    "url": "hxxps://veridawn[.]blog/slodycze-na-polskim-stole-wigilijnym-i-wielkanocnym/",
+    "score": 0.0033,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxps://cdiscount[.]tech/casque-de-v-lo-avec-feux-led-9462",
+    "score": 0.0038,
+    "source": "phishtank"
+   },
+   {
+    "url": "hxxps://huayiad[.]com/inspiration/photo-collection/view",
+    "score": 0.0044,
+    "source": "phishtank"
+   }
+  ],
+  "false_alarms": [
+   {
+    "url": "hxxps://substack-post-media[.]s3[.]us-east-1[.]amazonaws[.]com/post-files/218885795/7087c3ff-0f96-4e38-9e7e-1d0be092d61a.pdf?X-Amz-Algorithm",
+    "score": 0.9998,
+    "source": "hackernews"
+   },
+   {
+    "url": "hxxps://earthly[.]city/datasets/geoevent/naddr1qvzqqqyj3vpzpfe82g8nhe34mayaj656t2zctv0d5nsv6kjnss558wkrf4kapd30qq257vm6wddx5un4x94kkvtsf5mxk",
+    "score": 0.9993,
+    "source": "hackernews"
+   },
+   {
+    "url": "hxxps://spatiotemporal-composability[.]pages[.]dev/",
+    "score": 0.9978,
+    "source": "hackernews"
+   },
+   {
+    "url": "hxxps://starcraft-shooter-2026[.]pages[.]dev/",
+    "score": 0.9976,
+    "source": "hackernews"
+   },
+   {
+    "url": "hxxp://ongizacion[.]blogspot[.]com/",
+    "score": 0.9976,
+    "source": "wikipedia"
+   },
+   {
+    "url": "hxxps://reel-shop--bhaasmmm1234[.]replit[.]app/",
+    "score": 0.9961,
+    "source": "hackernews"
+   },
+   {
+    "url": "hxxps://www[.]montgomeryadvertiser[.]com/obituaries/ptus1478541?fbclid=IwY2xjawRxxUpleHRuA2FlbQIxMABicmlkETFNbU95WnRPekV5WXZldEx3c3J0YwZhcHB",
+    "score": 0.9957,
+    "source": "wikipedia"
+   },
+   {
+    "url": "hxxps://ht6618[.]shop/",
+    "score": 0.9956,
+    "source": "tranco"
+   },
+   {
+    "url": "hxxp://www[.]urbanizacao[.]cnpm[.]embrapa[.]br/conteudo/uf/rn.html",
+    "score": 0.9945,
+    "source": "wikipedia"
+   },
+   {
+    "url": "hxxps://quake-srp[.]pages[.]dev/",
+    "score": 0.9945,
+    "source": "hackernews"
+   }
+  ]
+ },
+ "leakage": {
+  "random_split": {
+   "features": {
+    "auc": 0.9836,
+    "ap": 0.9691,
+    "tpr_at_1pct": 0.7879,
+    "tpr_at_01pct": 0.519
+   },
+   "ngrams": {
+    "auc": 0.9916,
+    "ap": 0.9831,
+    "tpr_at_1pct": 0.8672,
+    "tpr_at_01pct": 0.5625
+   }
+  },
+  "honest_split": {
+   "features": {
+    "auc": 0.9747,
+    "ap": 0.9753,
+    "tpr_at_1pct": 0.726,
+    "tpr_at_01pct": 0.4874
+   },
+   "ngrams": {
+    "auc": 0.985,
+    "ap": 0.9847,
+    "tpr_at_1pct": 0.7986,
+    "tpr_at_01pct": 0.5315
+   }
+  },
+  "share_of_random_test_on_sites_seen_in_training": 0.428
+ },
+ "shortcut": {
+  "n_homepages": 18270,
+  "models": {
+   "features": {
+    "auc_on_its_own_kind_of_test": 0.9911,
+    "false_alarms_on_homepages": 0.0101,
+    "false_alarms_on_real_test_links": 0.7681,
+    "false_alarms_by_source": {
+     "hackernews": 0.7251,
+     "wikipedia": 0.9759,
+     "commoncrawl": 1.0
+    },
+    "caught": 0.9454
+   },
+   "ngrams": {
+    "auc_on_its_own_kind_of_test": 0.9873,
+    "false_alarms_on_homepages": 0.0101,
+    "false_alarms_on_real_test_links": 0.667,
+    "false_alarms_by_source": {
+     "hackernews": 0.6531,
+     "wikipedia": 0.8346,
+     "commoncrawl": 0.875
+    },
+    "caught": 0.8861
+   }
+  }
+ },
+ "robustness": [
+  {
+   "mutation": "none (original link)",
+   "plain": 0.8047,
+   "augmented": 0.7923,
+   "ensemble": 0.809,
+   "n": 3000,
+   "handled_by": "",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "upper-case host",
+   "plain": 0.8047,
+   "augmented": 0.7923,
+   "ensemble": 0.809,
+   "n": 3000,
+   "handled_by": "canonicaliser (model sees the identical string)",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "default port + trailing dot",
+   "plain": 0.8047,
+   "augmented": 0.7923,
+   "ensemble": 0.809,
+   "n": 3000,
+   "handled_by": "canonicaliser (model sees the identical string)",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "percent-encode path",
+   "plain": 0.8047,
+   "augmented": 0.7923,
+   "ensemble": 0.809,
+   "n": 3000,
+   "handled_by": "canonicaliser (model sees the identical string)",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "add #fragment",
+   "plain": 0.8047,
+   "augmented": 0.7923,
+   "ensemble": 0.809,
+   "n": 3000,
+   "handled_by": "canonicaliser (model sees the identical string)",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "prepend www.",
+   "plain": 0.7134,
+   "augmented": 0.8231,
+   "ensemble": 0.8148,
+   "n": 2889,
+   "handled_by": "model",
+   "legit_flagged": 0.0243
+  },
+  {
+   "mutation": "switch to https",
+   "plain": 0.7953,
+   "augmented": 0.7833,
+   "ensemble": 0.8003,
+   "n": 3000,
+   "handled_by": "model",
+   "legit_flagged": 0.013
+  },
+  {
+   "mutation": "add tracking params",
+   "plain": 0.965,
+   "augmented": 0.905,
+   "ensemble": 0.9163,
+   "n": 3000,
+   "handled_by": "model",
+   "legit_flagged": 0.0447
+  },
+  {
+   "mutation": "add friendly words",
+   "plain": 0.605,
+   "augmented": 0.814,
+   "ensemble": 0.7347,
+   "n": 3000,
+   "handled_by": "model",
+   "legit_flagged": 0.007
+  }
+ ],
+ "robustness_fpr": {
+  "plain": 0.01202,
+  "augmented": 0.01083
+ },
+ "importance": {
+  "permutation": [
+   {
+    "feature": "path_len",
+    "drop": 0.1843
+   },
+   {
+    "feature": "tld_risk",
+    "drop": 0.16
+   },
+   {
+    "feature": "shared_hosting",
+    "drop": 0.1425
+   },
+   {
+    "feature": "path_depth",
+    "drop": 0.1105
+   },
+   {
+    "feature": "host_len",
+    "drop": 0.0897
+   },
+   {
+    "feature": "sub_len",
+    "drop": 0.0685
+   },
+   {
+    "feature": "longest_path_token",
+    "drop": 0.0574
+   },
+   {
+    "feature": "max_digit_run",
+    "drop": 0.0555
+   },
+   {
+    "feature": "ext_php",
+    "drop": 0.0514
+   },
+   {
+    "feature": "sensitive_path",
+    "drop": 0.0491
+   },
+   {
+    "feature": "host_digits",
+    "drop": 0.0464
+   },
+   {
+    "feature": "label_gibberish",
+    "drop": 0.043
+   },
+   {
+    "feature": "label_len",
+    "drop": 0.0401
+   },
+   {
+    "feature": "https",
+    "drop": 0.0397
+   },
+   {
+    "feature": "sensitive_host",
+    "drop": 0.0376
+   },
+   {
+    "feature": "n_brands",
+    "drop": 0.0324
+   },
+   {
+    "feature": "path_digit_ratio",
+    "drop": 0.0241
+   },
+   {
+    "feature": "ext_html",
+    "drop": 0.0162
+   }
+  ],
+  "ablation": [
+   {
+    "removed": "nothing",
+    "tpr_at_1pct": 0.726,
+    "auc": 0.9747
+   },
+   {
+    "removed": "brand engine",
+    "tpr_at_1pct": 0.7144,
+    "auc": 0.9728
+   },
+   {
+    "removed": "TLD risk",
+    "tpr_at_1pct": 0.6668,
+    "auc": 0.9666
+   },
+   {
+    "removed": "gibberish + entropy",
+    "tpr_at_1pct": 0.7179,
+    "auc": 0.973
+   },
+   {
+    "removed": "https flag",
+    "tpr_at_1pct": 0.7151,
+    "auc": 0.9739
+   },
+   {
+    "removed": "path + query shape",
+    "tpr_at_1pct": 0.6115,
+    "auc": 0.9507
+   }
+  ]
+ },
+ "brands": [
+  {
+   "brand": "Allegro",
+   "india": false,
+   "n": 1438,
+   "kinds": {
+    "exact": 1437,
+    "typosquat": 1
+   },
+   "tested": 1034,
+   "caught": 1030,
+   "examples": [
+    "hxxp://allegro-ups[.]e-kei[.]pl/",
+    "hxxps://allegrolokalnie[.]pl-6435523432[.]shop/",
+    "hxxps://allegrolokalnie[.]pl-firmowe-22243[.]sbs/",
+    "hxxp://allegrolokalnie[.]pi-83794874532[.]click/?id=k8ejjk6a6e8keabbkc2bjececc57co"
+   ]
+  },
+  {
+   "brand": "WhatsApp",
+   "india": false,
+   "n": 182,
+   "kinds": {
+    "exact": 165,
+    "typosquat": 17
+   },
+   "tested": 44,
+   "caught": 44,
+   "examples": [
+    "hxxps://whatsapp-link-momxx[.]pages[.]dev/",
+    "hxxps://whatsappvips[.]com/",
+    "hxxps://www[.]chatwhatsappgroupinvite[.]zosrwhsp21[.]duckdns[.]org/",
+    "hxxps://chat-whatsapp-ig1ufpuk0q9c2vzoieql3f[.]ygto[.]com/"
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "india": false,
+   "n": 174,
+   "kinds": {
+    "exact": 167,
+    "typosquat": 5,
+    "homoglyph": 2
+   },
+   "tested": 44,
+   "caught": 42,
+   "examples": [
+    "hxxps://microsoftwebserver[.]mfs[.]gg/AMRftkg",
+    "hxxps://microsoftdocumenti-sharepoint[.]myportfolio[.]com/",
+    "hxxps://officce365-e63c9[.]firebaseapp[.]com/",
+    "hxxps://outlook-2023[.]webcindario[.]com/"
+   ]
+  },
+  {
+   "brand": "Facebook / Meta",
+   "india": false,
+   "n": 161,
+   "kinds": {
+    "exact": 140,
+    "typosquat": 17,
+    "homoglyph": 4
+   },
+   "tested": 36,
+   "caught": 36,
+   "examples": [
+    "hxxps://facebookcenter1001932473852[.]firebaseapp[.]com/",
+    "hxxps://facebookcenter1001932473852[.]web[.]app/",
+    "hxxps://facebookcenter100029385712[.]firebaseapp[.]com/",
+    "hxxps://facebookcenter100029385712[.]web[.]app/"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "india": false,
+   "n": 94,
+   "kinds": {
+    "exact": 89,
+    "typosquat": 5
+   },
+   "tested": 27,
+   "caught": 26,
+   "examples": [
+    "hxxps://vww-icloud[.]com/iframe/appleid2023.php?auth=139ad&amp;ID=",
+    "hxxp://icloud-imagens[.]com/dXJzP/",
+    "hxxps://icloud-imagens[.]com/expire/?5",
+    "hxxp://suporteicloud[.]net/"
+   ]
+  },
+  {
+   "brand": "Coinbase",
+   "india": false,
+   "n": 83,
+   "kinds": {
+    "exact": 82,
+    "typosquat": 1
+   },
+   "tested": 32,
+   "caught": 32,
+   "examples": [
+    "hxxps://coinbase-referral-code[.]vercel[.]app/",
+    "hxxps://coinbase_prologin_log[.]godaddysites[.]com/",
+    "hxxps://help---ex--azuure---coinbase-app[.]webflow[.]io/",
+    "hxxp://1479182-coinbase[.]com/"
+   ]
+  },
+  {
+   "brand": "PayPal",
+   "india": false,
+   "n": 68,
+   "kinds": {
+    "typosquat": 12,
+    "exact": 56
+   },
+   "tested": 18,
+   "caught": 18,
+   "examples": [
+    "hxxps://paypay-card[.]rwnyplb[.]cn/",
+    "hxxps://paypay-card[.]xbygjtd[.]cn/fingerprint.php",
+    "hxxps://paypay-card[.]gjqrczf[.]cn/fingerprint.php/",
+    "hxxps://paypay-card[.]xbygjtd[.]cn/fingerprint.php/"
+   ]
+  },
+  {
+   "brand": "Netflix",
+   "india": false,
+   "n": 57,
+   "kinds": {
+    "exact": 42,
+    "typosquat": 15
+   },
+   "tested": 28,
+   "caught": 23,
+   "examples": [
+    "hxxps://netflix-71f05[.]firebaseapp[.]com/",
+    "hxxps://netflix-71f05[.]web[.]app/",
+    "hxxps://netflix[.]gafiatechnologies[.]com/",
+    "hxxps://netflixnm[.]com/"
+   ]
+  },
+  {
+   "brand": "Instagram",
+   "india": false,
+   "n": 52,
+   "kinds": {
+    "exact": 51,
+    "typosquat": 1
+   },
+   "tested": 13,
+   "caught": 11,
+   "examples": [
+    "hxxp://instagrams[.]free[.]nf/?i=1",
+    "hxxps://instagrambusiness-supportcenter[.]pages[.]dev/",
+    "hxxps://instalgram[.]vercel[.]app/",
+    "hxxp://samplel-ks6yxvur5-instagramm[.]vercel[.]app/"
+   ]
+  },
+  {
+   "brand": "Telegram",
+   "india": false,
+   "n": 42,
+   "kinds": {
+    "exact": 42
+   },
+   "tested": 12,
+   "caught": 12,
+   "examples": [
+    "hxxps://ton-telegram[.]network/",
+    "hxxps://telegram[.]land/",
+    "hxxps://telegram-ca[.]pages[.]dev/",
+    "hxxp://telegram-channel[.]tech/"
+   ]
+  },
+  {
+   "brand": "Google",
+   "india": false,
+   "n": 37,
+   "kinds": {
+    "exact": 37
+   },
+   "tested": 13,
+   "caught": 10,
+   "examples": [
+    "hxxps://www[.]google[.]com[.]bn/amp/tiecteabreak.com/tmp/",
+    "hxxps://google-square-fr[.]blogspot[.]ae/",
+    "hxxps://ggzh-google[.]com[.]cn/",
+    "hxxps://www-app-google[.]com/"
+   ]
+  },
+  {
+   "brand": "DHL",
+   "india": false,
+   "n": 37,
+   "kinds": {
+    "exact": 37
+   },
+   "tested": 10,
+   "caught": 10,
+   "examples": [
+    "hxxps://sgin12-dhl[.]mdbgo[.]io/",
+    "hxxps://dhl[.]com-paiement[.]fr/",
+    "hxxps://dhl[.]com-paiement[.]fr/track/track.php",
+    "hxxps://dhl-deliveries-express[.]weebly[.]com/"
+   ]
+  },
+  {
+   "brand": "Steam",
+   "india": false,
+   "n": 33,
+   "kinds": {
+    "exact": 15,
+    "typosquat": 17,
+    "homoglyph": 1
+   },
+   "tested": 7,
+   "caught": 7,
+   "examples": [
+    "hxxps://www[.]steamcommunity[.]p250workshop[.]com/",
+    "hxxps://steam[.]community-confirm[.]com/",
+    "hxxps://steam[.]poweredworkitems[.]com/filedetails/sharedfile/id=3204295393",
+    "hxxps://steamcomumnity[.]com/profiles/76561197417321372"
+   ]
+  },
+  {
+   "brand": "Union Bank of India",
+   "india": true,
+   "n": 30,
+   "kinds": {
+    "exact": 30
+   },
+   "tested": 18,
+   "caught": 17,
+   "examples": [
+    "hxxps://atlanticunionbank[.]upstart[.]com/login-v1",
+    "hxxp://unionbank[.]phcom[.]uber[.]space/",
+    "hxxps://online-unionbankph-secure[.]com/online-banking/mobilenumber.php",
+    "hxxp://unionbankph[.]serveuser[.]com/unblock"
+   ]
+  },
+  {
+   "brand": "Income Tax Department",
+   "india": true,
+   "n": 27,
+   "kinds": {
+    "exact": 27
+   },
+   "tested": 5,
+   "caught": 5,
+   "examples": [
+    "hxxps://incometaxrefund[.]wixstudio[.]com/feat",
+    "hxxps://tensentric-dot-sharefilingcloud-downloads[.]uk[.]r[.]appspot[.]com/",
+    "hxxps://efilingtaxes[.]net/Wellsfargo/wellsfargo",
+    "hxxp://valley-dot-sharefilingcloud-downloads[.]uk[.]r[.]appspot[.]com/"
+   ]
+  },
+  {
+   "brand": "Binance",
+   "india": false,
+   "n": 24,
+   "kinds": {
+    "exact": 23,
+    "typosquat": 1
+   },
+   "tested": 7,
+   "caught": 5,
+   "examples": [
+    "hxxps://www[.]binance[.]info/?bfp",
+    "hxxps://binancevcxq[.]firebaseapp[.]com/",
+    "hxxps://binancevcxq[.]web[.]app/",
+    "hxxps://wap[.]x8-binance[.]vip/"
+   ]
+  },
+  {
+   "brand": "Amazon",
+   "india": false,
+   "n": 24,
+   "kinds": {
+    "exact": 24
+   },
+   "tested": 7,
+   "caught": 6,
+   "examples": [
+    "hxxps://amazon-s3-file-uploads[.]webflow[.]io/",
+    "hxxps://amazon-refund[.]cc/",
+    "hxxps://amazon-paiement[.]com/",
+    "hxxps://amazon-video-musique[.]com/annuler?token=null"
+   ]
+  },
+  {
+   "brand": "India Post",
+   "india": true,
+   "n": 10,
+   "kinds": {
+    "exact": 10
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxp://indiapost-in-govin[.]click/",
+    "hxxps://indiapost[.]addcl[.]com/",
+    "hxxps://indiapost[.]govina[.]top/",
+    "hxxps://indiaposth[.]top/in"
+   ]
+  },
+  {
+   "brand": "State Bank of India",
+   "india": true,
+   "n": 10,
+   "kinds": {
+    "exact": 10
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://sbi[.]mx/page/41/786/step5.php",
+    "hxxps://sbi[.]mx/page/41/786/payment-update-01.html",
+    "hxxps://sbi[.]mx/page/41/786/reset_account.php",
+    "hxxps://sbi[.]mx/page/41/786/1.php"
+   ]
+  },
+  {
+   "brand": "Axis Bank",
+   "india": true,
+   "n": 7,
+   "kinds": {
+    "exact": 7
+   },
+   "tested": 2,
+   "caught": 2,
+   "examples": [
+    "hxxps://www[.]axisbankplc[.]com/en/bank-smart/internet-banking/features-services.html",
+    "hxxps://axisbanksplash[.]in/submissions/prakshati/art/672b384805c7bf2c408bb932",
+    "hxxps://preview[.]axisbanksplash[.]in/",
+    "hxxp://axisbankybp[.]online-ap1[.]com/apply/photoupload_axisbank"
+   ]
+  },
+  {
+   "brand": "LinkedIn",
+   "india": false,
+   "n": 6,
+   "kinds": {
+    "exact": 4,
+    "typosquat": 2
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxps://instagram-linkedin-51-20[.]s3[.]amazonaws[.]com/instagram/linkedin/cat-020/",
+    "hxxps://linkedinloginserviceteamhelp[.]weebly[.]com/",
+    "hxxps://linkedln[.]authorizationservice[.]com/?r_id=01G8SVKX5CXJK9C6F4X218NKYC",
+    "hxxps://linkedln[.]authorizationservice[.]com/?r_id=01g8svkx5cxjk9c6f4x218nkyc"
+   ]
+  },
+  {
+   "brand": "ICICI Bank",
+   "india": true,
+   "n": 5,
+   "kinds": {
+    "exact": 5
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxps://icicibankb[.]top/i",
+    "hxxps://icici[.]akbartravels[.]com/",
+    "hxxps://icicibankf[.]sbs/i"
+   ]
+  },
+  {
+   "brand": "HDFC Bank",
+   "india": true,
+   "n": 4,
+   "kinds": {
+    "exact": 4
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxps://hdfc-sec[.]vercel[.]app/",
+    "hxxps://hdfc-flax[.]vercel[.]app/",
+    "hxxps://www[.]netbanking-hdfcbank[.]com/",
+    "hxxps://hdfc-shre1-iota[.]vercel[.]app/"
+   ]
+  },
+  {
+   "brand": "Paytm",
+   "india": true,
+   "n": 2,
+   "kinds": {
+    "exact": 2
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://paytm-wallet-user-app[.]vercel[.]app/signin",
+    "hxxps://paytm-wallet-user-app[.]vercel[.]app/"
+   ]
+  },
+  {
+   "brand": "Flipkart",
+   "india": true,
+   "n": 2,
+   "kinds": {
+    "exact": 2
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://www[.]flipkartz[.]quickchargers[.]xyz/papi/OFFER/earphone",
+    "hxxps://flipkart-offer-zone[.]shop/rozarpay%20jio%20web"
+   ]
+  },
+  {
+   "brand": "Jio",
+   "india": true,
+   "n": 2,
+   "kinds": {
+    "exact": 2
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxp://www[.]myjio-offr[.]xyz/on"
+   ]
+  },
+  {
+   "brand": "Myntra",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://myntra-summer-sale-offer[.]pages[.]dev/login"
+   ]
+  },
+  {
+   "brand": "UPI / NPCI / BHIM",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://upi[.]incode[.]jp/main/login.htm"
+   ]
+  },
+  {
+   "brand": "IRCTC",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": []
+  },
+  {
+   "brand": "Kotak Mahindra Bank",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "typosquat": 1
+   },
+   "tested": 1,
+   "caught": 1,
+   "examples": [
+    "hxxps://kotak111[.]github[.]io/netflix-page"
+   ]
+  },
+  {
+   "brand": "Upstox",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://upstoxprologic[.]godaddysites[.]com/"
+   ]
+  },
+  {
+   "brand": "Angel One",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": []
+  },
+  {
+   "brand": "PhonePe",
+   "india": true,
+   "n": 1,
+   "kinds": {
+    "exact": 1
+   },
+   "tested": 0,
+   "caught": 0,
+   "examples": [
+    "hxxps://iphonepens[.]com/zee/y!hoo/yahoo!accountverification.htm"
+   ]
+  }
+ ],
+ "gate": {
+  "rule": "The learned detector ships only if, on future never-seen sites, it catches more phishing than the red-flag checklist at the same 1% false-alarm budget.",
+  "ensemble_tpr_at_1pct": 0.8209,
+  "checklist_tpr_at_1pct": 0.0652,
+  "best_single": "ngrams",
+  "best_single_tpr_at_1pct": 0.7777,
+  "passed": true,
+  "ensemble_beats_best_single": true
+ },
+ "build_seconds": 1026.1
+}
